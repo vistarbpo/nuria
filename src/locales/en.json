@@ -23,5 +23,144 @@
   "common": {
     "bank_offer_sub_title_multiple": "Pay for your purchases via one of the following bank cards and get the specified discount",
     "bank_offer_sub_title_single": "Pay for your purchases via :bank_name bank card and get discount"
+  },
+  "nuria": {
+    "nav": {
+      "home": "Home",
+      "howItWorks": "How It Works",
+      "benefits": "Benefits",
+      "results": "Results",
+      "reviews": "Reviews",
+      "faq": "FAQ",
+      "shop": "Shop",
+      "shopNow": "Shop Now"
+    },
+    "hero": {
+      "headline": "Advanced Red Light Therapy,",
+      "headlineHighlight": "Reimagined",
+      "headlineEnd": "for Home Use.",
+      "subheadline": "Clinically-inspired LED technology designed to rejuvenate your skin in minutes per session.",
+      "shopButton": "Shop NURIA Mask",
+      "howItWorksButton": "How It Works"
+    },
+    "trust": {
+      "dermatologist": "Dermatologist Inspired",
+      "safe": "Safe & Non-Invasive",
+      "clinical": "Clinically Researched",
+      "warranty": "1-Year Warranty",
+      "moneyBack": "30-Day Money-Back"
+    },
+    "benefits": {
+      "label": "Benefits",
+      "title": "Transform Your Skin",
+      "subtitle": "Experience the science-backed benefits of LED light therapy, designed for visible results you can feel.",
+      "fineLines": {
+        "title": "Reduces Fine Lines & Wrinkles",
+        "desc": "Red light stimulates cellular renewal, helping to smooth and soften visible signs of aging."
+      },
+      "collagen": {
+        "title": "Boosts Collagen & Elasticity",
+        "desc": "Promotes natural collagen production for firmer, more youthful-looking skin over time."
+      },
+      "skinTone": {
+        "title": "Improves Skin Tone & Texture",
+        "desc": "Even out skin tone and refine texture for a naturally radiant, healthy complexion."
+      },
+      "calms": {
+        "title": "Calms & Supports Recovery",
+        "desc": "Gentle light therapy helps soothe irritation and supports your skin's natural healing process."
+      }
+    },
+    "howItWorks": {
+      "label": "How It Works",
+      "title": "Simple. Effective. Luxurious.",
+      "subtitle": "Just three easy steps to radiant, rejuvenated skin—no appointments needed.",
+      "step1": {
+        "title": "Cleanse Your Face",
+        "desc": "Start with clean, dry skin. Remove makeup and impurities to ensure optimal light absorption."
+      },
+      "step2": {
+        "title": "Wear the Mask",
+        "desc": "Secure the NURIA mask comfortably and select your preferred light mode for your session time."
+      },
+      "step3": {
+        "title": "Relax & Rejuvenate",
+        "desc": "Sit back while red and infrared light penetrates deeply to rejuvenate your skin from within."
+      },
+      "scienceTitle": "The Science of Red Light Therapy",
+      "scienceDesc": "Red and near-infrared light wavelengths (630-850nm) penetrate the skin to reach the mitochondria—the powerhouse of your cells. This stimulates ATP production, boosting cellular energy and promoting natural healing processes. The result? Enhanced collagen synthesis, improved circulation, and visibly healthier skin—all without UV exposure or invasive treatments."
+    },
+    "product": {
+      "label": "Featured Product",
+      "title": "NURIA LED Therapy Mask",
+      "reviews": "reviews",
+      "save": "Save",
+      "description": "Experience professional-grade LED light therapy at home. The NURIA mask combines three powerful wavelengths to address multiple skin concerns—from fine lines to uneven tone—in just 10-20 minutes per session.",
+      "feature1": "3 Light Modes (Red / Near Infrared / Blue)",
+      "feature2": "Lightweight & Comfortable Design",
+      "feature3": "Medical-Grade LEDs",
+      "feature4": "USB Rechargeable",
+      "feature5": "Touch-Free Operation",
+      "feature6": "Auto Timer Function",
+      "addToCart": "Add to Cart",
+      "freeShipping": "Free shipping • 30-day money-back guarantee",
+      "bestSeller": "Best Seller",
+      "currency": "SAR"
+    },
+    "results": {
+      "label": "Real Results",
+      "title": "See the Transformation",
+      "subtitle": "Real stories from real customers experiencing visible improvements in their skin.",
+      "disclaimer": "*Individual results may vary. Consistent use as directed is recommended for best results.",
+      "weeksOfUse": "weeks of use",
+      "testimonial1": "After 8 weeks of consistent use, my fine lines around my eyes have noticeably softened. I'm amazed!",
+      "author1": "Sarah M., 42",
+      "testimonial2": "My skin tone is so much more even now. The redness and discoloration I struggled with for years has improved dramatically.",
+      "author2": "Jennifer L., 38",
+      "testimonial3": "I can see a real difference in my skin's texture and firmness. It feels plumper and looks more youthful.",
+      "author3": "Michelle K., 45"
+    },
+    "testimonials": {
+      "label": "Reviews",
+      "title": "Loved by Thousands",
+      "subtitle": "Join our community of glowing, happy customers.",
+      "prev": "Previous testimonials",
+      "next": "Next testimonials"
+    },
+    "faq": {
+      "label": "FAQ",
+      "title": "Common Questions",
+      "subtitle": "Everything you need to know about the NURIA LED Therapy Mask.",
+      "q1": "Is red light therapy safe?",
+      "a1": "Yes, red light therapy is considered very safe when used as directed. It's a non-invasive, UV-free treatment that has been studied extensively. The NURIA mask uses medical-grade LEDs at specific wavelengths (630-850nm) that are well-documented for their safety and efficacy. However, we recommend consulting with a dermatologist if you have specific skin conditions or concerns.",
+      "q2": "How often should I use the NURIA mask?",
+      "a2": "For optimal results, we recommend using the NURIA mask 3-5 times per week for 10-20 minutes per session. Consistency is key—regular use over 8-12 weeks typically yields the most noticeable improvements. You can adjust frequency based on your skin's response and your personal routine.",
+      "q3": "When will I see results?",
+      "a3": "While some users report a healthy glow after the first few sessions, significant visible improvements typically become apparent after 4-8 weeks of consistent use. Deeper benefits like collagen production and fine line reduction continue to develop over 12 weeks or more. Individual results may vary based on skin type, age, and consistency of use.",
+      "q4": "Can I use the mask with my skincare products?",
+      "a4": "Yes! For best results, use the NURIA mask on clean, dry skin. After your session, apply your serums and moisturizers—the light therapy can actually enhance product absorption. Avoid using photosensitizing products (like retinol or certain acids) immediately before your session if you experience any sensitivity.",
+      "q5": "What's the difference between the light modes?",
+      "a5": "The NURIA mask features three light modes: Red light (630nm) targets fine lines, wrinkles, and promotes collagen production. Near-infrared light (850nm) penetrates deeper to support healing and reduce inflammation. Blue light (415nm) helps address acne-causing bacteria and can help clarify skin. You can use them individually or combine modes based on your skin goals.",
+      "q6": "What is your shipping and return policy?",
+      "a6": "We offer free standard shipping on all orders within Saudi Arabia (3-5 business days). Express shipping is available for an additional fee. We stand behind our product with a 30-day money-back guarantee—if you're not satisfied, simply return the mask in its original packaging for a full refund. All NURIA masks also include a 1-year warranty against manufacturing defects."
+    },
+    "footer": {
+      "description": "Advanced LED light therapy reimagined for home use. Experience the future of skincare with clinically-inspired technology.",
+      "company": "Company",
+      "aboutNuria": "About NURIA",
+      "ourStory": "Our Story",
+      "blog": "Blog",
+      "careers": "Careers",
+      "support": "Support",
+      "contactUs": "Contact Us",
+      "faq": "FAQ",
+      "shippingInfo": "Shipping Info",
+      "returns": "Returns",
+      "legal": "Legal",
+      "privacyPolicy": "Privacy Policy",
+      "termsOfService": "Terms of Service",
+      "cookiePolicy": "Cookie Policy",
+      "copyright": "NURIA Beauty Tech. All rights reserved."
+    }
   }
 }

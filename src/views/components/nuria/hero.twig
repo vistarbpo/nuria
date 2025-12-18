@@ -1,0 +1,51 @@
+{# NURIA Hero Section #}
+<section id="home" class="nuria-hero relative min-h-screen flex items-center overflow-hidden">
+    <!-- Subtle background pattern -->
+    <div class="absolute inset-0 opacity-30">
+        <div class="absolute top-20 right-20 w-96 h-96 bg-primary/5 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-20 left-20 w-80 h-80 bg-primary/5 rounded-full blur-3xl"></div>
+    </div>
+
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-16">
+        <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+            <!-- Content -->
+            <div class="text-center lg:text-start animate-fade-in-up">
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-serif leading-tight mb-6">
+                    {{ trans('nuria.hero.headline') }} <span class="text-primary">{{ trans('nuria.hero.headlineHighlight') }}</span> {{ trans('nuria.hero.headlineEnd') }}
+                </h1>
+                <p class="text-lg sm:text-xl text-muted-foreground max-w-xl mx-auto lg:mx-0 mb-8 leading-relaxed">
+                    {{ trans('nuria.hero.subheadline') }}
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                    <salla-button href="#shop" class="btn-hero btn-xl">
+                        {{ trans('nuria.hero.shopButton') }}
+                    </salla-button>
+                    <salla-button href="#how-it-works" variant="outline" class="btn-hero-outline btn-xl">
+                        {{ trans('nuria.hero.howItWorksButton') }}
+                    </salla-button>
+                </div>
+            </div>
+
+            <!-- Hero Video -->
+            <div class="relative animate-fade-in-delay-2">
+                <div class="relative z-10 rounded-3xl overflow-hidden shadow-2xl">
+                    <video
+                        autoplay
+                        loop
+                        muted
+                        playsinline
+                        poster="{{ 'images/nuria-product.png'|asset }}"
+                        class="w-full max-w-lg mx-auto bg-background"
+                    >
+                        <source src="{{ 'videos/header-video.mp4'|asset }}" type="video/mp4">
+                    </video>
+                </div>
+                <!-- Glow effect behind video -->
+                <div class="absolute inset-0 flex items-center justify-center -z-10">
+                    <div class="w-80 h-80 bg-primary/10 rounded-full blur-3xl animate-pulse-soft"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+

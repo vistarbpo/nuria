@@ -1,0 +1,535 @@
+/* NURIA Luxury Wellness Design System */
+
+// Import Google Fonts
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap');
+
+// NURIA CSS Variables
+:root {
+    --nuria-blue: 189 44% 58%;
+    --nuria-blue-light: 189 50% 75%;
+    --nuria-blue-dark: 189 45% 45%;
+    
+    --nuria-background: 0 0% 100%;
+    --nuria-foreground: 220 20% 20%;
+    --nuria-card: 0 0% 100%;
+    --nuria-primary: 189 44% 58%;
+    --nuria-primary-foreground: 0 0% 100%;
+    --nuria-secondary: 30 10% 96%;
+    --nuria-muted: 210 20% 96%;
+    --nuria-muted-foreground: 220 10% 50%;
+    --nuria-accent: 189 50% 95%;
+    --nuria-border: 220 13% 91%;
+    --nuria-radius: 0.75rem;
+    
+    --nuria-shadow-soft: 0 4px 20px -4px hsl(220 20% 20% / 0.08);
+    --nuria-shadow-card: 0 8px 30px -8px hsl(220 20% 20% / 0.1);
+    --nuria-shadow-elevated: 0 20px 50px -15px hsl(220 20% 20% / 0.15);
+    --nuria-shadow-glow: 0 0 40px hsl(189 44% 58% / 0.2);
+    
+    --nuria-gradient-hero: linear-gradient(135deg, hsl(189 50% 98%) 0%, hsl(0 0% 100%) 50%, hsl(30 30% 98%) 100%);
+    --nuria-gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(210 20% 99%) 100%);
+    --nuria-gradient-cta: linear-gradient(135deg, hsl(189 44% 58%) 0%, hsl(189 50% 65%) 100%);
+}
+
+// NURIA Typography
+.nuria-hero,
+.nuria-benefits,
+.nuria-how-it-works,
+.nuria-product,
+.nuria-results,
+.nuria-testimonials,
+.nuria-faq {
+    h1, h2, h3, h4, h5, h6 {
+        font-family: 'Cormorant Garamond', serif;
+        font-weight: 500;
+        letter-spacing: -0.02em;
+        line-height: 1.2;
+    }
+    
+    body, p, span, a {
+        font-family: 'DM Sans', sans-serif;
+    }
+}
+
+// Hero Section
+.nuria-hero {
+    background: var(--nuria-gradient-hero);
+    min-height: 100vh;
+    
+    .bg-primary\/5 {
+        background-color: hsl(var(--nuria-primary) / 0.05);
+    }
+    
+    .bg-primary\/10 {
+        background-color: hsl(var(--nuria-primary) / 0.1);
+    }
+}
+
+// Trust Badges
+.nuria-trust-badges {
+    background-color: hsl(var(--nuria-secondary) / 0.5);
+    border-top: 1px solid hsl(var(--nuria-border));
+    border-bottom: 1px solid hsl(var(--nuria-border));
+}
+
+// Benefits Section
+.nuria-benefits {
+    .bg-card {
+        background-color: hsl(var(--nuria-card));
+    }
+    
+    .shadow-soft {
+        box-shadow: var(--nuria-shadow-soft);
+    }
+    
+    .card-hover {
+        transition: all 0.3s;
+        
+        &:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--nuria-shadow-elevated);
+        }
+    }
+}
+
+// How It Works
+.nuria-how-it-works {
+    background-color: hsl(var(--nuria-secondary) / 0.3);
+}
+
+// Product Section
+.nuria-product {
+    .bg-gradient-card {
+        background: var(--nuria-gradient-card);
+    }
+    
+    .shadow-card {
+        box-shadow: var(--nuria-shadow-card);
+    }
+    
+    .shadow-glow {
+        box-shadow: var(--nuria-shadow-glow);
+    }
+}
+
+// Results Section
+.nuria-results {
+    background-color: hsl(var(--nuria-secondary) / 0.3);
+    
+    .bg-gradient-card {
+        background: var(--nuria-gradient-card);
+    }
+}
+
+// Testimonials
+.nuria-testimonials {
+    .testimonials-container {
+        transition: transform 0.5s ease-out;
+    }
+}
+
+// FAQ Section
+.nuria-faq {
+    background-color: hsl(var(--nuria-secondary) / 0.3);
+    
+    .faq-item {
+        &.active {
+            .faq-answer {
+                display: block;
+            }
+            
+            .faq-question i {
+                transform: rotate(180deg);
+            }
+        }
+    }
+}
+
+// Buttons
+.btn-hero {
+    background: var(--nuria-gradient-cta);
+    color: hsl(var(--nuria-primary-foreground));
+    box-shadow: var(--nuria-shadow-glow);
+    border-radius: calc(var(--nuria-radius) - 2px);
+    padding: 1rem 2rem;
+    font-size: 1.125rem;
+    font-weight: 500;
+    transition: all 0.2s;
+    
+    &:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--nuria-shadow-elevated);
+    }
+}
+
+.btn-hero-outline {
+    background: transparent;
+    color: hsl(var(--nuria-primary));
+    border: 2px solid hsl(var(--nuria-primary));
+    border-radius: calc(var(--nuria-radius) - 2px);
+    padding: 1rem 2rem;
+    font-size: 1.125rem;
+    font-weight: 500;
+    transition: all 0.2s;
+    
+    &:hover {
+        background: hsl(var(--nuria-primary));
+        color: hsl(var(--nuria-primary-foreground));
+    }
+}
+
+.btn-cta {
+    background: var(--nuria-gradient-cta);
+    color: hsl(var(--nuria-primary-foreground));
+    font-weight: 600;
+    box-shadow: var(--nuria-shadow-glow);
+    border-radius: calc(var(--nuria-radius) - 2px);
+    padding: 1rem 2rem;
+    font-size: 1.125rem;
+}
+
+// Section Padding
+.section-padding {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    
+    @media (min-width: 768px) {
+        padding-top: 7rem;
+        padding-bottom: 7rem;
+    }
+    
+    @media (min-width: 1024px) {
+        padding-top: 8rem;
+        padding-bottom: 8rem;
+    }
+}
+
+// Animations
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse-soft {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.7;
+    }
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.6s ease-out forwards;
+}
+
+.animate-fade-in-up {
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.animate-fade-in-delay-2 {
+    animation: fadeInUp 0.8s ease-out 0.2s forwards;
+    opacity: 0;
+}
+
+.animate-pulse-soft {
+    animation: pulse-soft 3s ease-in-out infinite;
+}
+
+// Utility Classes
+.text-primary {
+    color: hsl(var(--nuria-primary));
+}
+
+.text-muted-foreground {
+    color: hsl(var(--nuria-muted-foreground));
+}
+
+.bg-background {
+    background-color: hsl(var(--nuria-background));
+}
+
+.bg-card {
+    background-color: hsl(var(--nuria-card));
+}
+
+.bg-secondary {
+    background-color: hsl(var(--nuria-secondary));
+}
+
+.bg-accent {
+    background-color: hsl(var(--nuria-accent));
+}
+
+.border-border {
+    border-color: hsl(var(--nuria-border));
+}
+
+.shadow-soft {
+    box-shadow: var(--nuria-shadow-soft);
+}
+
+.shadow-card {
+    box-shadow: var(--nuria-shadow-card);
+}
+
+.shadow-glow {
+    box-shadow: var(--nuria-shadow-glow);
+}
+
+// Responsive Grid
+.grid {
+    display: grid;
+}
+
+.gap-6 {
+    gap: 1.5rem;
+}
+
+.gap-8 {
+    gap: 2rem;
+}
+
+.gap-12 {
+    gap: 3rem;
+}
+
+@media (min-width: 640px) {
+    .sm\:grid-cols-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 768px) {
+    .md\:grid-cols-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    
+    .md\:grid-cols-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 1024px) {
+    .lg\:grid-cols-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    
+    .lg\:grid-cols-4 {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+// Flexbox Utilities
+.flex {
+    display: flex;
+}
+
+.items-center {
+    align-items: center;
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.flex-col {
+    flex-direction: column;
+}
+
+// Text Utilities
+.text-center {
+    text-align: center;
+}
+
+.text-start {
+    text-align: start;
+}
+
+// Spacing
+.mb-4 {
+    margin-bottom: 1rem;
+}
+
+.mb-6 {
+    margin-bottom: 1.5rem;
+}
+
+.mb-8 {
+    margin-bottom: 2rem;
+}
+
+.mt-4 {
+    margin-top: 1rem;
+}
+
+.mt-12 {
+    margin-top: 3rem;
+}
+
+.p-8 {
+    padding: 2rem;
+}
+
+.px-4 {
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.py-5 {
+    padding-top: 1.25rem;
+    padding-bottom: 1.25rem;
+}
+
+.py-12 {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+.py-16 {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+}
+
+.pt-24 {
+    padding-top: 6rem;
+}
+
+.pb-16 {
+    padding-bottom: 4rem;
+}
+
+// Border Radius
+.rounded-2xl {
+    border-radius: 1rem;
+}
+
+.rounded-3xl {
+    border-radius: 1.5rem;
+}
+
+.rounded-full {
+    border-radius: 9999px;
+}
+
+.rounded-xl {
+    border-radius: 0.75rem;
+}
+
+// Other Utilities
+.w-full {
+    width: 100%;
+}
+
+.h-full {
+    height: 100%;
+}
+
+.object-cover {
+    object-fit: cover;
+}
+
+.overflow-hidden {
+    overflow: hidden;
+}
+
+.relative {
+    position: relative;
+}
+
+.absolute {
+    position: absolute;
+}
+
+.fixed {
+    position: fixed;
+}
+
+.z-50 {
+    z-index: 50;
+}
+
+.top-0 {
+    top: 0;
+}
+
+.left-0 {
+    left: 0;
+}
+
+.right-0 {
+    right: 0;
+}
+
+.leading-relaxed {
+    line-height: 1.75;
+}
+
+.whitespace-nowrap {
+    white-space: nowrap;
+}
+
+.opacity-30 {
+    opacity: 0.3;
+}
+
+.opacity-90 {
+    opacity: 0.9;
+}
+
+.blur-3xl {
+    filter: blur(64px);
+}
+
+.line-through {
+    text-decoration: line-through;
+}
+
+.uppercase {
+    text-transform: uppercase;
+}
+
+.tracking-widest {
+    letter-spacing: 0.1em;
+}
+
+.hidden {
+    display: none;
+}
+
+@media (min-width: 1024px) {
+    .lg\:flex {
+        display: flex;
+    }
+    
+    .lg\:hidden {
+        display: none;
+    }
+}
+
+// RTL Support
+[dir="rtl"] {
+    .text-start {
+        text-align: right;
+    }
+}
+

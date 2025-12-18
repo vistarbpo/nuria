@@ -1,0 +1,97 @@
+{# NURIA Product Section #}
+<section id="shop" class="nuria-product section-padding bg-background">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+            <!-- Product Image -->
+            <div class="relative">
+                <div class="bg-gradient-card rounded-3xl p-8 lg:p-12 shadow-card">
+                    <img src="{{ 'images/nuria-product.png'|asset }}" alt="NURIA LED Therapy Mask" class="w-full max-w-md mx-auto">
+                </div>
+                <!-- Badge -->
+                <div class="absolute top-4 right-4 bg-primary text-white px-4 py-2 rounded-full text-sm font-medium shadow-glow">
+                    {{ trans('nuria.product.bestSeller') }}
+                </div>
+            </div>
+
+            <!-- Product Info -->
+            <div>
+                <span class="text-primary font-medium text-sm uppercase tracking-widest mb-4 block">
+                    {{ trans('nuria.product.label') }}
+                </span>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-serif mb-4">
+                    {{ trans('nuria.product.title') }}
+                </h2>
+
+                <!-- Rating -->
+                <div class="flex items-center gap-2 mb-6">
+                    <div class="flex">
+                        {% for i in 1..5 %}
+                            <i class="sicon-star-fill text-primary"></i>
+                        {% endfor %}
+                    </div>
+                    <span class="text-muted-foreground text-sm">
+                        4.9 (2,847 {{ trans('nuria.product.reviews') }})
+                    </span>
+                </div>
+
+                <!-- Price - Using Salla product data -->
+                {% if product %}
+                    <div class="flex items-baseline gap-3 mb-6 flex-wrap">
+                        <span class="text-4xl font-serif">
+                            {{ product.price.formatted }}
+                        </span>
+                        {% if product.compare_at_price and product.compare_at_price.value > product.price.value %}
+                            <span class="text-xl text-muted-foreground line-through">
+                                {{ product.compare_at_price.formatted }}
+                            </span>
+                            {% set savings = product.compare_at_price.value - product.price.value %}
+                            <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm font-medium">
+                                {{ trans('nuria.product.save') }} {{ savings|number_format }} {{ currency.symbol }}
+                            </span>
+                        {% endif %}
+                    </div>
+                {% else %}
+                    <div class="flex items-baseline gap-3 mb-6 flex-wrap">
+                        <span class="text-4xl font-serif">1120 {{ currency.symbol }}</span>
+                        <span class="text-xl text-muted-foreground line-through">1495 {{ currency.symbol }}</span>
+                        <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm font-medium">
+                            {{ trans('nuria.product.save') }} 375 {{ currency.symbol }}
+                        </span>
+                    </div>
+                {% endif %}
+
+                <p class="text-muted-foreground leading-relaxed mb-8">
+                    {{ trans('nuria.product.description') }}
+                </p>
+
+                <!-- Features -->
+                <ul class="space-y-3 mb-8">
+                    {% for i in 1..6 %}
+                        <li class="flex items-center gap-3">
+                            <div class="w-5 h-5 rounded-full bg-primary/10 flex items-center justify-center flex-shrink-0">
+                                <i class="sicon-check text-primary text-xs"></i>
+                            </div>
+                            <span>{{ trans('nuria.product.feature' ~ i) }}</span>
+                        </li>
+                    {% endfor %}
+                </ul>
+
+                <!-- CTA - Using Salla product component -->
+                {% if product %}
+                    <salla-add-product-button product-id="{{ product.id }}" class="w-full sm:w-auto">
+                        {{ trans('nuria.product.addToCart') }}
+                    </salla-add-product-button>
+                {% else %}
+                    <salla-button href="#shop" class="btn-cta btn-xl w-full sm:w-auto">
+                        {{ trans('nuria.product.addToCart') }}
+                    </salla-button>
+                {% endif %}
+
+                <p class="text-muted-foreground text-sm mt-4">
+                    {{ trans('nuria.product.freeShipping') }}
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+

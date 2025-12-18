@@ -1,0 +1,78 @@
+{# NURIA How It Works Section #}
+<section id="how-it-works" class="nuria-how-it-works section-padding bg-secondary/30">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section Header -->
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <span class="text-primary font-medium text-sm uppercase tracking-widest mb-4 block">
+                {{ trans('nuria.howItWorks.label') }}
+            </span>
+            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-serif mb-6">
+                {{ trans('nuria.howItWorks.title') }}
+            </h2>
+            <p class="text-muted-foreground text-lg">
+                {{ trans('nuria.howItWorks.subtitle') }}
+            </p>
+        </div>
+
+        <!-- Steps -->
+        <div class="grid md:grid-cols-3 gap-8 lg:gap-12 mb-16">
+            <div class="relative text-center">
+                <div class="relative z-10">
+                    <div class="w-24 h-24 mx-auto rounded-full bg-card shadow-card border border-border/50 flex items-center justify-center mb-6">
+                        <i class="sicon-droplets text-primary text-3xl"></i>
+                    </div>
+                    <span class="text-primary font-serif text-5xl opacity-20 absolute -top-2 left-1/2 -translate-x-1/2">01</span>
+                </div>
+                <h3 class="text-xl font-serif mb-3">
+                    {{ trans('nuria.howItWorks.step1.title') }}
+                </h3>
+                <p class="text-muted-foreground text-sm leading-relaxed max-w-xs mx-auto">
+                    {{ trans('nuria.howItWorks.step1.desc') }}
+                </p>
+            </div>
+
+            <div class="relative text-center">
+                <div class="hidden md:block absolute top-12 left-1/2 w-full h-px bg-border"></div>
+                <div class="relative z-10">
+                    <div class="w-24 h-24 mx-auto rounded-full bg-card shadow-card border border-border/50 flex items-center justify-center mb-6">
+                        <i class="sicon-clock text-primary text-3xl"></i>
+                    </div>
+                    <span class="text-primary font-serif text-5xl opacity-20 absolute -top-2 left-1/2 -translate-x-1/2">02</span>
+                </div>
+                <h3 class="text-xl font-serif mb-3">
+                    {{ trans('nuria.howItWorks.step2.title') }}
+                </h3>
+                <p class="text-muted-foreground text-sm leading-relaxed max-w-xs mx-auto">
+                    {{ trans('nuria.howItWorks.step2.desc') }}
+                </p>
+            </div>
+
+            <div class="relative text-center">
+                <div class="hidden md:block absolute top-12 left-1/2 w-full h-px bg-border"></div>
+                <div class="relative z-10">
+                    <div class="w-24 h-24 mx-auto rounded-full bg-card shadow-card border border-border/50 flex items-center justify-center mb-6">
+                        <i class="sicon-sparkles text-primary text-3xl"></i>
+                    </div>
+                    <span class="text-primary font-serif text-5xl opacity-20 absolute -top-2 left-1/2 -translate-x-1/2">03</span>
+                </div>
+                <h3 class="text-xl font-serif mb-3">
+                    {{ trans('nuria.howItWorks.step3.title') }}
+                </h3>
+                <p class="text-muted-foreground text-sm leading-relaxed max-w-xs mx-auto">
+                    {{ trans('nuria.howItWorks.step3.desc') }}
+                </p>
+            </div>
+        </div>
+
+        <!-- Science Explanation -->
+        <div class="max-w-3xl mx-auto bg-card rounded-2xl p-8 lg:p-10 shadow-soft border border-border/50">
+            <h3 class="text-xl font-serif mb-4 text-center">
+                {{ trans('nuria.howItWorks.scienceTitle') }}
+            </h3>
+            <p class="text-muted-foreground leading-relaxed text-center">
+                {{ trans('nuria.howItWorks.scienceDesc') }}
+            </p>
+        </div>
+    </div>
+</section>
+

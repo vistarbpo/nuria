@@ -1,0 +1,82 @@
+{# NURIA Results Section #}
+<section id="results" class="nuria-results section-padding bg-secondary/30">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section Header -->
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <span class="text-primary font-medium text-sm uppercase tracking-widest mb-4 block">
+                {{ trans('nuria.results.label') }}
+            </span>
+            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-serif mb-6">
+                {{ trans('nuria.results.title') }}
+            </h2>
+            <p class="text-muted-foreground text-lg">
+                {{ trans('nuria.results.subtitle') }}
+            </p>
+        </div>
+
+        <!-- Results Grid -->
+        <div class="grid md:grid-cols-3 gap-6 lg:gap-8">
+            <div class="bg-card rounded-2xl overflow-hidden shadow-soft border border-border/50 card-hover">
+                <div class="aspect-[4/3] bg-gradient-card flex items-center justify-center">
+                    <div class="text-center p-6">
+                        <div class="w-20 h-20 mx-auto rounded-full bg-accent flex items-center justify-center mb-4">
+                            <span class="text-primary font-serif text-2xl">S</span>
+                        </div>
+                        <span class="text-sm text-muted-foreground">8 {{ trans('nuria.results.weeksOfUse') }}</span>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <p class="leading-relaxed mb-4 italic">
+                        "{{ trans('nuria.results.testimonial1') }}"
+                    </p>
+                    <p class="text-primary font-medium text-sm">
+                        — {{ trans('nuria.results.author1') }}
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-card rounded-2xl overflow-hidden shadow-soft border border-border/50 card-hover">
+                <div class="aspect-[4/3] bg-gradient-card flex items-center justify-center">
+                    <div class="text-center p-6">
+                        <div class="w-20 h-20 mx-auto rounded-full bg-accent flex items-center justify-center mb-4">
+                            <span class="text-primary font-serif text-2xl">J</span>
+                        </div>
+                        <span class="text-sm text-muted-foreground">12 {{ trans('nuria.results.weeksOfUse') }}</span>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <p class="leading-relaxed mb-4 italic">
+                        "{{ trans('nuria.results.testimonial2') }}"
+                    </p>
+                    <p class="text-primary font-medium text-sm">
+                        — {{ trans('nuria.results.author2') }}
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-card rounded-2xl overflow-hidden shadow-soft border border-border/50 card-hover">
+                <div class="aspect-[4/3] bg-gradient-card flex items-center justify-center">
+                    <div class="text-center p-6">
+                        <div class="w-20 h-20 mx-auto rounded-full bg-accent flex items-center justify-center mb-4">
+                            <span class="text-primary font-serif text-2xl">M</span>
+                        </div>
+                        <span class="text-sm text-muted-foreground">6 {{ trans('nuria.results.weeksOfUse') }}</span>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <p class="leading-relaxed mb-4 italic">
+                        "{{ trans('nuria.results.testimonial3') }}"
+                    </p>
+                    <p class="text-primary font-medium text-sm">
+                        — {{ trans('nuria.results.author3') }}
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <p class="text-center text-muted-foreground text-sm mt-12">
+            {{ trans('nuria.results.disclaimer') }}
+        </p>
+    </div>
+</section>
+
